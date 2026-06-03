@@ -1,0 +1,103 @@
+PandoraGuard - Roblox Process Monitor & Auto-Revival 🛡️
+Alat monitoring Roblox sederhana namun kuat untuk Android yang secara otomatis me-restart game saat crash dan mendeteksi error koneksi.
+
+✨ Fitur Utama
+✅ Auto-Restart: Otomatis buka ulang Roblox jika crash/force close.
+✅ Deteksi Error: Mendeteksi error koneksi (277, 279, 403, 524, dll) dan reconnect otomatis.
+✅ Optimasi Performa: Membersihkan RAM dan cache secara berkala.
+✅ Notifikasi Discord: Mengirim status dan laporan crash ke webhook Discord.
+✅ Monitoring Real-time: Dashboard live yang ringan di Termux.
+
+---
+
+📦 Cara Install
+Persyaratan
+Android 7.0+ dengan akses ROOT (Magisk/KernelSU).
+Aplikasi Termux (Download dari F-Droid).
+
+Langkah 1: Install Logika Dasar di Termux
+Buka Termux dan jalankan perintah ini (copy-paste):
+
+Desktop Copy:
+```pkg update -y && pkg upgrade -y && pkg install -y lua53 tsu android-tools wget curl```
+
+Mobile Copy:
+`pkg update -y && pkg upgrade -y && pkg install -y lua53 tsu android-tools wget curl`
+
+Langkah 2: Download Script
+Masuk ke folder download (pilih salah satu cara di bawah):
+
+(Menggunakan wget):
+Desktop Copy:
+```cd /sdcard/Download && wget https://raw.githubusercontent.com/k1r4-id/Pandoraguard-Prod/refs/heads/main/pandoraguard-v1.lua```
+
+Mobile Copy:
+`cd /sdcard/Download && wget https://raw.githubusercontent.com/k1r4-id/Pandoraguard-Prod/refs/heads/main/pandoraguard-v1.lua`
+---
+
+🚀 Cara Menjalankan
+Setelah didownload, jalankan script dengan perintah berikut:
+
+Desktop Copy:
+```cd /sdcard/Download && lua pandoraguard-v1.lua```
+
+Mobile Copy:
+`cd /sdcard/Download && lua pandoraguard-v1.lua`
+
+Pengaturan Awal:
+Saat pertama kali dijalankan, Anda akan diminta untuk memasukkan:
+Link Private Server: Masukkan link VIP server atau link game roblox
+Webhook Discord: (Opsional) Untuk notifikasi.
+Pengaturan Lain: Tekan Enter untuk default (Auto-Revival: ON).
+
+---
+
+English Version :us:
+📦 How to Install
+Requirements
+Android 7.0+ with ROOT access (Magisk/KernelSU).
+Termux app (Download from F-Droid).
+
+Step 1: Install Dependencies in Termux
+Open Termux and run this combined command (copy-paste):
+
+Desktop Copy:
+```pkg update -y && pkg upgrade -y && pkg install -y lua53 tsu android-tools wget curl```
+
+Mobile Copy:
+`pkg update -y && pkg upgrade -y && pkg install -y lua53 tsu android-tools wget curl`
+
+Step 2: Download Script
+Choose one method below:
+
+ (Using wget):
+Desktop Copy:
+```cd /sdcard/Download && wget https://raw.githubusercontent.com/k1r4-id/Pandora-make-P-ada-Guardnya/refs/heads/main/pandoraguard.lua```
+
+Mobile Copy:
+`cd /sdcard/Download && wget https://raw.githubusercontent.com/k1r4-id/Pandora-make-P-ada-Guardnya/refs/heads/main/pandoraguard.lua`
+
+OR
+
+Method 2 (Using curl):
+Desktop Copy:
+```cd /sdcard/Download && curl -L https://raw.githubusercontent.com/k1r4-id/Pandoraguard-Prod/refs/heads/main/pandoraguard-v1.lua -o pandoraguard.lua```
+
+Mobile Copy:
+`cd /sdcard/Download && curl -L https://raw.githubusercontent.com/k1r4-id/Pandoraguard-Prod/refs/heads/main/pandoraguard-v1.lua -o pandoraguard.lua`
+
+---
+
+🚀 How to Run
+After downloading, run with:
+
+Desktop Copy:
+```cd /sdcard/Download && lua pandoraguard.lua```
+
+Mobile Copy:
+`cd /sdcard/Download && lua pandoraguard.lua`
+
+First Setup:
+Private Server Link: Paste VIP link or Roblox game link.
+Discord Webhook: (Optional) For notifications.
+Other Settings: Press Enter for defaults.
